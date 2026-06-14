@@ -1,0 +1,18 @@
+# print(15+3)
+# print(15-3)
+# print(15*3)
+# print(15/3)
+# print(15%3)
+# print(15//3)
+# print(15**3)
+
+#Mera wala code
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+print("Addition: ", a + b)
+print("Subtraction: ", a - b)
+print("Division: ", a / b)
+print("MMultiplication: ", a * b)
+print("Exponential: ", a ** b)
+print("Modulus: ", a % b)
+print("Floor Division: ", a // b)
